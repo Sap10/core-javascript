@@ -45,7 +45,7 @@ function askForNumber(promptText){
  * @returns {number}
  */
 function computerGeneratedNumber(){
-    return Math.ceil((Math.random() * 10) + 1);
+    return Math.ceil((Math.random() * 10));
 }
 
 /**
@@ -55,7 +55,7 @@ function numberComparison(){
     let userPrompt = askForNumber("Please enter a number between 1 to 10");
     if(userPrompt === 0) {
         alert('Please enter a number between 1 to 10!');
-        numberComparison();
+        return;
     }
     userPrompt = Number(userPrompt);
     console.log(userPrompt, computerGeneratedNumb);
@@ -66,12 +66,17 @@ function numberComparison(){
 
     if (userPrompt > computerGeneratedNumb){
         alert('user prompt is greater than computer prompt');
+        count++;
         numberComparison();
     } else if (userPrompt < computerGeneratedNumb){
         alert('user prompt is less than computer prompt');
+        count++;
         numberComparison();
     } else if (userPrompt === computerGeneratedNumb){
         alert('correct number');
+        count++;
+        alert(`total attempt : ${count}`);
+        count = 0;
         return;
     }
 }
