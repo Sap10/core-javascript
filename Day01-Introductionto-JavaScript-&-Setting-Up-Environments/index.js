@@ -1,6 +1,6 @@
 /**
  * #1. 1995 - Brendan Eich creates JavaScript in 10 days at Netscape.
- * #2. 1996 - Microsoft releases JScript for interne explorer.
+ * #2. 1996 - Microsoft releases JScript for internet explorer.
  * #3. 1997 - ECMAScript (ES1) is standardized.
  * #4. 1999 - ES3 introduces Regex & exception handling.
  * #5. 2005 - AJAX revolutionizes web interactivity.

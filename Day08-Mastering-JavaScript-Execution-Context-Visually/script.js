@@ -4,8 +4,7 @@
 
 
 /**
- * Lexically environment  : Where your code is physically placed or physically sitting so that javascript as a language can look into the lexically placement of the 
- * code pices and make sure it adhere the grammer your language so finally it passes to and execute your code.
+ * Lexically environment  : Where your code is physically placed or physically sitting so that javascript as a language can look into the lexically placement of the code pices and make sure it adhere the grammer your language so finally it passes to and execute your code.
  */
 
 

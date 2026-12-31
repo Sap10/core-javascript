@@ -17,7 +17,7 @@ console.log('name is : ', name);
  */
 
 /**
- * temoral dead zone : Before initialize if you try to access any variable then it give 'Reference error'.
+ * temporal dead zone : Before initialize if you try to access any variable then it give 'Reference error'.
  * 
  * 
  */

@@ -16,7 +16,7 @@ console.log(fruit);
 /**
  * Variable rules
  * 
- * #1. variable name mus have digites and letter.
+ * #1. variable name must have digites and letter.
  * #2. The name can have $ and _
  * #3. The first character must not be a digit.
  * #4. No Reserve keyword.
