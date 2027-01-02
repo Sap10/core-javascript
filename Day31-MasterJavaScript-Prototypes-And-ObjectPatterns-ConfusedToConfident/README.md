@@ -49,3 +49,26 @@ const object1 = {
 
 console.log(object1.randNumb());
 ```
+
+*From a function if we want to create an object from a function then we do like the following way :*
+
+```javascript
+function Car(name, model, year){
+    this.name = name;
+    this.model = model;
+    this.year = year;
+    this.wheelNumber = function(){
+        return 4;
+    }
+}
+
+const bmw = new Car("BMW", 2026, "Blue");
+
+console.log(bmw);
+
+console.log(bmw.wheelNumber());
+```
+
+*NOTE : Anyone who wants to create an instance of the constructor can pass arguments to it.*
+
+*In JavaScript, a constructor is a special function or method used to create and initialize objects.*

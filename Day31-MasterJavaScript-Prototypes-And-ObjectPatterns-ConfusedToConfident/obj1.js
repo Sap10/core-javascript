@@ -6,3 +6,9 @@ function Car(name, model, year){
         return 4;
     }
 }
+
+const bmw = new Car("BMW", 2026, "Blue");
+
+console.log(bmw);
+
+console.log(bmw.wheelNumber());
